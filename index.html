@@ -1,226 +1,52 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Benjamin Panny</title>
-    <style>
-        :root {
-            --primary-color: #2c3e50;
-            --secondary-color: #3498db;
-            --background-color: #f8f9fa;
-            --text-color: #333;
-        }
-
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            line-height: 1.6;
-            margin: 0;
-            padding: 0;
-            background-color: var(--background-color);
-            color: var(--text-color);
-        }
-
-        header {
-            background-color: var(--primary-color);
-            color: white;
-            padding: 2rem;
-            text-align: center;
-        }
-
-        h1 {
-            margin: 0;
-            font-size: 2.5rem;
-        }
-
-        .subtitle {
-            font-size: 1.2rem;
-            opacity: 0.9;
-            margin-top: 0.5rem;
-        }
-        
-        .contact-info {
-            margin-top: 1rem;
-            font-size: 0.9rem;
-        }
-        
-        .contact-info a {
-            color: #ecf0f1;
-            text-decoration: underline;
-        }
-
-        main {
-            max-width: 800px;
-            margin: 2rem auto;
-            padding: 0 1rem;
-        }
-
-        section {
-            margin-bottom: 2rem;
-            background: white;
-            padding: 1.5rem;
-            border-radius: 8px;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-        }
-
-        h2 {
-            color: var(--primary-color);
-            border-bottom: 2px solid var(--secondary-color);
-            padding-bottom: 0.5rem;
-            margin-top: 0;
-        }
-        
-        h3 {
-            color: var(--primary-color);
-            font-size: 1.1rem;
-            margin-top: 1.5rem;
-            margin-bottom: 0.5rem;
-        }
-
-        a {
-            color: var(--secondary-color);
-            text-decoration: none;
-            transition: color 0.3s ease;
-        }
-
-        a:hover {
-            color: var(--primary-color);
-            text-decoration: underline;
-        }
-
-        .nav {
-            background: white;
-            padding: 1rem;
-            text-align: center;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-            position: sticky;
-            top: 0;
-            z-index: 100;
-        }
-
-        .nav a {
-            margin: 0 1rem;
-            font-weight: 500;
-        }
-        
-        ul {
-            padding-left: 20px;
-        }
-        
-        li {
-            margin-bottom: 0.5rem;
-        }
-        
-        .publication {
-            margin-bottom: 1rem;
-        }
-        
-        .publication-title {
-            font-weight: bold;
-        }
-
-        @media (max-width: 600px) {
-            header {
-                padding: 1rem;
-            }
-
-            h1 {
-                font-size: 2rem;
-            }
-
-            .nav a {
-                display: block;
-                margin: 0.5rem 0;
-            }
-        }
-    </style>
-</head>
-<body>
-    <header>
-        <h1>Benjamin Panny</h1>
-        <div class="subtitle">Ph.D. Student in Intelligent Systems</div>
-        <div class="contact-info">
-            University of Pittsburgh | <a href="mailto:bmp83@pitt.edu">bmp83@pitt.edu</a>
-        </div>
-    </header>
-
-    <nav class="nav">
-        <a href="#about-me">About Me</a>
-        <a href="#scientific-research">Research</a>
-        <a href="#virtual-exploratorium">Virtual Exploratorium</a>
-    </nav>
-
-    <main>
-        <section id="about-me">
-            <h2>About Me</h2>
-            <p>Welcome to my homepage! My name is Ben and I am a Ph.D. student in the Intelligent Systems Program at the University of Pittsburgh School of Computing and Information, advised by <a href="https://aminrahimian.github.io">Dr. Amin Rahimian</a>. I am a Graduate Student Researcher in the <a href="https://www.engineering.pitt.edu/subsites/Labs/sociotechnical-systems/home/">Sociotechnical Systems Lab</a>.</p>
-            
-            <p>I hold an M.S. in Biostatistics (Health Data Science) from the University of Pittsburgh School of Public Health and a B.S. in Neuroscience/Psychology from the University of Rochester. My background bridges the gap between biological systems, statistics, and computational intelligence.</p>
-            
-            <p>Most recently, I have worked as a Multi-Agent Systems Research Intern at the <strong>Honda Research Institute</strong> and as a Research Intern with the <strong>AI-READI Consortium</strong> (NIH). You can access my resume <a href="doc/afrl_summer_resume.pdf">here</a>.</p>
-        </section>
-        
-        <section id="scientific-research">
-            <h2>Scientific Research</h2>
-            <p>My research uses computational, statistical, and topological techniques to model complex systems, from public health dynamics to the geometry of latent spaces in AI. Here's a glimpse of some of my work:</p>
-
-            <ul>
-                <li><strong>Topological Perspectives on AI Efficiency:</strong> Moving beyond linear interventions in Large Language Models (LLMs) by exploring the differential topology of activation manifolds. Can we "steer" models more efficiently by respecting the geometry of their latent space?</li>
-                <li><strong>Mechanistic Interpretability for Biomarker Discovery:</strong> Adapting "hypothesis triage" frameworks to foundation models in healthcare. I am currently using Sparse Autoencoders (SAEs) to decompose the latent space of retinal imaging models, aiming to distill "black box" representations into clinically interpretable biomarkers for metabolic disease.</li>
-                <li><strong>Multi-Agent Systems (MAS):</strong> Investigating the "Specialist's Dilemma" and how rigid specialization creates system-level bottlenecks in ad-hoc collaboration.</li>
-                <li><strong>Epidemic Modeling:</strong> Developing national-scale stochastic reaction-diffusion models (e.g., SEIRV) of contagion and stopping rules + evaluation metrics for Monte Carlo simulations.</li>
-                <li><strong>Data Privacy & Ethics:</strong> Evaluating privacy-enhancing technologies (PETs) and the alignment of data access requests with licensing terms in large-scale medical datasets.</li>
-            </ul>
-            <h3>Selected Recent Publications</h3>
-            <div class="publication">
-                <div class="publication-title">Too Many Specialists: Emergent Inefficiencies and Bottlenecks for Multi-Agent Ad-Hoc Collaboration</div>
-                <div>Panny B, Zahedi Z, Mehrotra S, Akash K. <em>Proceedings of the 25th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2026)</em>. [To appear]</div>
-            </div>
-            <div class="publication">
-                <div class="publication-title">Privacy at Scale in Networked Healthcare</div>
-                <div>Rahimian MA, Panny B, & Joshi JBD. <em>7th IEEE International Conference on Trust, Privacy and Security in Intelligent Systems (TPS 2026)</em>.</div>
-            </div>
-            
-            <p style="margin-top: 1.5rem;">You can find a full list of my scientific publications on my <a href="https://scholar.google.com/citations?hl=en&user=zpDgH3AAAAAJ&view_op=list_works">Google Scholar Page</a>.</p>
-        </section>
-        
-        <section id="virtual-exploratorium">
-            <h2>Virtual Exploratorium</h2>
-            <p>I use visualizations to build intuition for interesting mathematical concepts. Translating abstract concepts into dynamic geometry makes their meaning far more tangible.</p>
-            <p>
-                <strong>Wasserstein vs. KL Divergence:</strong> This animation visualizes the relationship between the Wasserstein-1 distance and Kullback-Leibler (KL) Divergence for two normal distributions as their means diverge. It highlights why Wasserstein is often a more robust metric for distributions with non-overlapping support—a key concept in my work on simulation stopping rules.
-            </p>
-            <img src="img/faceted_normal_KL_WD_anim.gif" alt="Animation of Wasserstein vs. KL Divergence" style="width:100%; max-width:600px; display:block; margin:auto; border-radius:8px; margin-bottom: 2rem;">
-            
-            <p>
-                <strong>Variance Inflation in Linear Models:</strong> In a linear regression model, correlated inputs (multicollinearity) inflate beta coefficient variance, distorting the perceived impact of inputs on the outcome.
-            </p>
-            <img src="img/beta_covariance.gif" alt="Animation of Variance Inflation" style="width:100%; max-width:600px; display:block; margin:auto; border-radius:8px;">
-            <p>
-                <strong>Gyroid:</strong> This is a gyroid, a triply periodic minimal surface (TPMS) that divides space into two congruent, interpenetrating labyrinths. The animation visualizes the surface defined by the trigonometric approximation $\sin(x)\cos(y) + \sin(y)\cos(z) + \sin(z)\cos(x) = t$.
-                <br><br>
-                The "morphing" effect demonstrates the topology's evolution as the <strong>level set parameter ($t$)</strong> cycles between approximately -1.4 and 1.4. At $t=0$, the channels have equal volume; as the value shifts toward the extremes, one labyrinth expands while the other contracts, illustrating the surface's continuous deformation before the channels pinch off.
-            </p>
-            <img src="img/gyroid_morph_spin.gif" alt="Animation of Variance Inflation" style="width:100%; max-width:600px; display:block; margin:auto; border-radius:8px;">
-        </section>
-        
-        <!-- <section id="bookshelf">
-            <h2>Bookshelf & Resources</h2>
-            <p>A collection of resources that have influenced my thinking:</p>
-            <ul>
-                <li><a href="https://teachyourselfcs.com/">teachyourselfcs.com</a> – Essential roadmap for CS fundamentals.</li>
-                <li><em>The Road to Reality</em> by Roger Penrose – A comprehensive guide to the physical universe and its mathematical underpinnings.</li>
-                <li><em>Benchmarks as Microscopes: A Call for Model Metrology</em> – On the importance of rigorous measurement in AI evaluation.</li>
-                <li>Recent readings on <strong>Persistent Homology</strong> and the <strong>Geometry of Embeddings</strong> (e.g., the "Shared Global and Local Geometry" papers from CoLM).</li>
-            </ul>
-        </section>
-
-        <section id="links">
-            <h2>Links</h2>
-            <ul>
-                <li><a href="music/chromatic_intervals.html">A Musician's Guide to Chromatic Intervals</a> – A resource born from my interest in music theory and composition.</li>
-            </ul>
-        </section> -->
-    </main>
-</body>
-</html>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Benjamin Panny — Ph.D. researcher at the University of Pittsburgh working on AI agents, machine learning, statistical inference, and experimental design.">
+<title>Benjamin Panny | Research</title>
+<style>
+:root{color-scheme:light;--ink:#202a36;--muted:#586574;--blue:#205b85;--line:#dce3e9;--paper:#fff}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}main,header,footer{max-width:940px;margin:auto;padding:0 30px}header{padding-top:58px;padding-bottom:22px}h1{font-size:clamp(2rem,5vw,3rem);line-height:1.12;letter-spacing:-.035em;margin:0 0 10px}h2{font-size:1.45rem;letter-spacing:-.02em;margin:0 0 20px;border-bottom:1px solid var(--line);padding-bottom:9px}h3{font-size:1.05rem;line-height:1.4;margin:0 0 5px}p{margin:0 0 12px}a{color:var(--blue);text-underline-offset:3px}a:hover{color:#102f49}a:focus-visible{outline:2px solid var(--blue);outline-offset:4px}.sub,.meta{color:var(--muted)}.sub{font-size:1.1rem}.links,nav{display:flex;flex-wrap:wrap;gap:8px 22px}.links{margin:16px 0 24px}nav{padding:13px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:.92rem}nav a{text-decoration:none;font-weight:600}section{margin:32px 0 42px;scroll-margin-top:20px}.entry{margin:0 0 22px}.row{display:flex;justify-content:space-between;gap:15px;align-items:baseline}.date{color:var(--muted);font-size:.88rem;white-space:nowrap}.meta{font-size:.93rem;margin-bottom:5px}ul{padding-left:20px;margin:7px 0}li{margin:4px 0}.pub{margin-bottom:18px}.pub p{margin:3px 0;font-size:.93rem}.group{font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:700;margin:24px 0 12px}.research-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px 30px}.research-grid p{font-size:.95rem;margin:0}footer{border-top:1px solid var(--line);padding-top:16px;padding-bottom:32px;color:var(--muted);font-size:.9rem}@media(max-width:600px){main,header,footer{padding-left:20px;padding-right:20px}header{padding-top:30px}.research-grid{grid-template-columns:1fr}.row{display:block}.date{display:block;margin-bottom:4px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head><body>
+<header>
+<h1>Benjamin Panny</h1>
+<p class="sub">Ph.D. Student in Intelligent Systems · University of Pittsburgh</p>
+<div class="links"><a href="mailto:bmp83@pitt.edu">Email</a><a href="https://scholar.google.com/citations?user=zpDgH3AAAAAJ">Google Scholar</a><a href="https://github.com/bpanny">GitHub</a></div>
+<p>I am a Ph.D. student in the <a href="https://www.engineering.pitt.edu/subsites/Labs/sociotechnical-systems/home/">Sociotechnical Systems Lab</a>, advised by <a href="https://aminrahimian.github.io">M. Amin Rahimian</a>. My research combines machine learning, statistical inference, and experimental design, with applications to autonomous scientific experimentation, multi-agent systems, materials discovery, and public health.</p>
+<nav aria-label="Page navigation"><a href="#research">Research</a><a href="#experience">Experience</a><a href="#publications">Publications</a><a href="#education">Education</a><a href="#teaching">Teaching &amp; awards</a></nav>
+</header>
+<main>
+<section id="research"><h2>Research</h2><div class="research-grid">
+<div><h3>AI agents and autonomous experimentation</h3><p>LLM-based agents for statistical reasoning, experimental design, and automated data analysis. At AFRL, I developed a parallelizable multi-agent framework for autonomous machine learning experiments on HPC systems.</p></div>
+<div><h3>Multi-agent systems</h3><p>Agent-based modeling of ad hoc collaboration, specialization, workload inequality, and emergent network structure. <a href="doc/aamas_full_paper.pdf">AAMAS 2026 paper</a>.</p></div>
+<div><h3>Bayesian optimization and materials discovery</h3><p>Physics-informed predictive models for liquid crystal elastomer design and cost-aware Bayesian optimization for surface reconstruction under data scarcity.</p></div>
+<div><h3>Statistical methods for computational simulation</h3><p>Adaptive and a priori sample size determination for epidemiological simulations, with an emphasis on the precision of estimated outcome distributions. <a href="https://github.com/bpanny/epi-sim-precision">Analysis code</a>.</p></div>
+<div><h3>AI evaluation and responsible data use</h3><p>Evaluation of cultural fidelity in LLM-generated survey data, documentation and use of medical datasets, and privacy-enhancing technologies.</p></div>
+<div><h3>Sequential decision-making</h3><p>Ongoing investigation of energy-based models for active inference and sequential decision-making.</p></div>
+</div></section>
+<section id="experience"><h2>Research experience</h2>
+<div class="entry"><div class="row"><h3>University of Pittsburgh · Sociotechnical Systems Lab</h3><span class="date">2024–present</span></div><div class="meta">Graduate Student Researcher</div><ul><li>Investigating LLM agents for statistical reasoning, experimental design, and automated data analysis.</li><li>Developing predictive models for liquid crystal elastomers and cost-aware Bayesian optimization methods.</li><li>Developing precision-based simulation sample size methods and national-scale epidemic simulations for vaccination intervention evaluation.</li></ul></div>
+<div class="entry"><div class="row"><h3>Air Force Research Laboratory · Sensors Directorate</h3><span class="date">2026</span></div><div class="meta">AI/ML Research Intern</div><ul><li>Developed a modular, parallelizable LLM-based multi-agent framework for autonomous machine learning experimentation on HPC systems.</li><li>Investigated LLM-driven and multi-objective Bayesian optimization of synthetic pre-training and real-data fine-tuning dataset compositions for synthetic aperture radar classifiers.</li><li>Implemented a minimax generator–adversary game for robust dataset design.</li></ul></div>
+<div class="entry"><div class="row"><h3>AI-READI Consortium (NIH)</h3><span class="date">2025–2026</span></div><div class="meta">Research Intern</div><ul><li>Led an analysis of data access requests to characterize early dataset use.</li><li>Evaluated medical data standards, ethical frameworks, and privacy-enhancing technologies including differential privacy and synthetic data.</li></ul></div>
+<div class="entry"><div class="row"><h3>Honda Research Institute</h3><span class="date">2025</span></div><div class="meta">Multi-Agent Systems Research Intern</div><ul><li>Developed an agent-based model of ad hoc collaboration with heterogeneous skills and social traits.</li><li>Identified how rigid specialization can create system-level bottlenecks, workload inequality, and fragmented social networks.</li></ul></div>
+<div class="entry"><div class="row"><h3>UPMC · Clinical Application of Neuroscience Lab</h3><span class="date">2023–present</span></div><div class="meta">Systems Programmer/Analyst</div><ul><li>Published research on neural substrates of negative reinforcement learning in OCD.</li><li>Developed a database and R data processing pipelines for a multisite clinical trial.</li></ul></div>
+</section>
+<section id="publications"><h2>Selected publications &amp; manuscripts</h2>
+<div class="group">Accepted &amp; published</div>
+<div class="pub"><h3>Too Many Specialists: Emergent Inefficiencies and Bottlenecks for Multi-Agent Ad-Hoc Collaboration</h3><p><strong>Panny B</strong>, Zahedi Z, Mehrotra S, Misu T, Akash K. (2026). <em>AAMAS 2026.</em></p><a href="doc/aamas_full_paper.pdf">Full paper</a> · <a href="doc/aamas_extended_abstract.pdf">Extended abstract</a></div>
+<div class="pub"><h3>Dataset documentation for responsible AI: Analysis of suitability and usage for health datasets</h3><p>Heinke A, Huang L, Simpkins KU, et al., including <strong>Panny B</strong>. (2026). <em>npj Digital Medicine.</em></p><a href="https://doi.org/10.1038/s41746-026-02714-2">DOI</a></div>
+<div class="pub"><h3>Privacy at Scale in Networked Healthcare</h3><p>Rahimian MA, <strong>Panny B</strong>, Joshi JBD. (2026). <em>IEEE TPS.</em></p><a href="https://www.arxiv.org/pdf/2601.04298">Paper</a></div>
+<div class="pub"><h3>Altered Neural Activity During Negative Reinforcement in People with Obsessive-Compulsive Disorder</h3><p><strong>Panny B</strong>, Price RB, Wears A, Ahmari SE. (2024). <em>Cognitive Therapy and Research.</em></p><a href="https://link.springer.com/article/10.1007/s10608-024-10475-z">Paper</a></div>
+<div class="pub"><h3>Rapid Neuroplasticity Changes and Response to Intravenous Ketamine: A Randomized Controlled Trial in Treatment-Resistant Depression</h3><p>Kopelman J, Keller TA, <strong>Panny B</strong>, et al. (2023). <em>Translational Psychiatry.</em></p><a href="https://www.nature.com/articles/s41398-023-02451-0">Paper</a></div>
+<div class="pub"><h3>A Novel, Brief, Fully Automated Intervention to Extend the Antidepressant Effect of a Single Ketamine Infusion: A Randomized Clinical Trial</h3><p>Price RB, Spotts C, <strong>Panny B</strong>, et al. (2022). <em>American Journal of Psychiatry.</em></p><a href="https://pubmed.ncbi.nlm.nih.gov/36128684/">Paper</a></div>
+<div class="group">Submitted manuscripts</div>
+<div class="pub"><h3>Precision-Based Sample Size Determination for Epidemiological Simulations</h3><p><strong>Panny B</strong>, Rahimian MA, Kumar P, Hochheiser H. (2026). Submitted to <em>Epidemics</em>.</p><a href="https://github.com/bpanny/epi-sim-precision">Code</a></div>
+<div class="pub"><h3>Beyond WEIRD: Auditing Cultural Fidelity, WEIRD Defaults, and Cross-Country Distortion in LLM-Generated Survey Data</h3><p>Akella US, <strong>Panny B</strong>, Rahimian MA. (2026). Submitted to ACM FAccT 2027.</p></div>
+<div class="group">In preparation</div>
+<div class="pub"><h3>Data-Driven Rational Design of Liquid Crystal Elastomers via Bayesian Optimization</h3><p><strong>Panny B</strong>, Sivakumar I, AboHussien A, Meenakshisundaram RS, Rahimian MA.</p></div>
+<div class="pub"><h3>Early Signals of Data Use: A Content Analysis of Data Access Requests for the AI-READI Dataset</h3><p>Cuddy C, <strong>Panny B</strong> (co-first authors), Pittock H, Singer SJ, Baer AP, Patel B, AI-READI Consortium.</p></div>
+<div class="pub"><h3>A Community-Informed NLP and Network Simulation Toolkit for Addressing Vaccine Hesitancy</h3><p><strong>Panny B</strong>, Rahimian MA, et al.</p></div>
+</section>
+<section id="education"><h2>Education</h2><div class="entry"><div class="row"><h3>University of Pittsburgh</h3><span class="date">2024–present</span></div><p>Ph.D. in Intelligent Systems · Advisor: M. Amin Rahimian</p></div><div class="entry"><div class="row"><h3>University of Pittsburgh</h3><span class="date">2024</span></div><p>M.S. in Biostatistics, Health Data Science concentration</p><p class="meta">Thesis: Continuous-Time Structural Equation Modelling of Fatigue and Physical Activity with Missing Data during Chemotherapy Treatment</p></div><div class="entry"><div class="row"><h3>University of Rochester</h3><span class="date">2017</span></div><p>B.S., B.A., Neuroscience and Psychology</p></div></section>
+<section id="teaching"><h2>Teaching, presentations &amp; awards</h2><h3>Graduate Teaching Assistant · University of Pittsburgh</h3><p class="meta">Fall 2026</p><ul><li>CS 1571: Foundations of Artificial Intelligence</li><li>Honors CS 1666: Principles of Computer Game Design and Implementation</li></ul><div class="group">Selected presentations</div><ul><li>American Diabetes Association Scientific Sessions (2026): Interpretable Heterogeneity in Daily Glucose Traces Within and Across Diabetes Severity Groups — poster.</li><li>Honda Research Institute (2025): Too Many Specialists — research talk.</li><li>EAAMO (2025): Modeling the Public Health Impact of Vaccination Reminders and Misinformation — poster.</li></ul><div class="group">Selected honors</div><ul><li>HAIL Graduate Student Award (2026)</li><li>Delta Omega Biostatistics Dissertation Award (2024)</li><li>Biostatistics Chairman's Excellence Award (2021–2023)</li></ul></section>
+</main><footer>Benjamin Panny · <a href="mailto:bmp83@pitt.edu">bmp83@pitt.edu</a></footer></body></html>
